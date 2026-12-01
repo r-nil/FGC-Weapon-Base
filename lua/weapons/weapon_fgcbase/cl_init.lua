@@ -130,6 +130,10 @@ function SWEP:DrawHUD()
 	end
 end
 
+function SWEP:DoDrawCrosshair()
+	return true
+end
+
 local nodraw = {Draw = false}
 function SWEP:CustomAmmoDisplay()
 	if self.NoAmmoDisplay then return nodraw end
